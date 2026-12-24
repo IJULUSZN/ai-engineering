@@ -1,4 +1,4 @@
-# AI Engineering Portfolio
+# AI Engineering 
 
 A collection of five self-contained artificial intelligence and machine learning projects covering intelligent agents, classical search and graph theory, constraint satisfaction, probabilistic reasoning, and supervised learning.
 
